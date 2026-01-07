@@ -1,7 +1,7 @@
 [
   {
     "name": "msToken",
-    "value": "oN5rkJobJ0pHP4xaq41j18BPoja_vzCwJikGoyZo0Cu1nuE-1GvqnYvCdOeM_kxslEh3dg0halzdPMDyrdaykkGytexhm1u-lb6Lgi32p0_AEzqYTBl-AbZyFUzZUqumq7CRMT-BKk-9LM0=",
+    "value": "abc",
     "domain": "www.tiktok.com",
     "path": "/",
     "expires": 1763118631,
@@ -15,7 +15,7 @@
   },
   {
     "name": "msToken",
-    "value": "oN5rkJobJ0pHP4xaq41j18BPoja_vzCwJikGoyZo0Cu1nuE-1GvqnYvCdOeM_kxslEh3dg0halzdPMDyrdaykkGytexhm1u-lb6Lgi32p0_AEzqYTBl-AbZyFUzZUqumq7CRMT-BKk-9LM0=",
+    "value": "abc",
     "domain": ".tiktok.com",
     "path": "/",
     "expires": 1756206631.729228,
@@ -30,7 +30,7 @@
   },
   {
     "name": "store-country-sign",
-    "value": "MEIEDN2QU9uPyE6--vpTFwQgC77czPWCPGHVJtqkkW-N3359Ku2RzR8bVVpF0NPoR8IEEDg5W5YyT1Irm3bFo_ZnOo4",
+    "value": "abc",
     "domain": ".tiktok.com",
     "path": "/",
     "expires": 1770723945.886972,
@@ -58,7 +58,7 @@
   },
   {
     "name": "s_v_web_id",
-    "value": "verify_mebc20y9_Rqo6Soha_2Olb_4NWl_8hjV_rsE8UiejuHcT",
+    "value": "bac",
     "domain": ".tiktok.com",
     "path": "/",
     "expires": -1,
@@ -72,7 +72,7 @@
   },
   {
     "name": "perf_feed_cache",
-    "value": "{%22expireTimestamp%22:1756616400000%2C%22itemIds%22:[%227520823611830144263%22%2C%227535731343838219528%22]}",
+    "value": "abc",
     "domain": ".www.tiktok.com",
     "path": "/",
     "expires": 1756617813,
